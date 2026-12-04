@@ -1,0 +1,1122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sri Mahalakshmi Mysore Pak Co. — Est. 1935 | Royal Palace Road, Mysuru</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --mahogany: #190d07;
+      --mahogany-mid: #27150c;
+      --mahogany-card: #22120a;
+      --gold: #d9a441;
+      --gold-bright: #f5cd79;
+      --gold-dim: rgba(217, 164, 65, 0.28);
+      --ivory: #fdf6e9;
+      --ivory-muted: #d8c7ad;
+      --crimson: #b8292f;
+      --saffron: #e67e22;
+      --emerald: #1f7a4c;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      user-select: none;
+    }
+
+    body {
+      background-color: var(--mahogany);
+      background-image:
+        radial-gradient(circle at 15% 10%, rgba(217, 164, 65, 0.14) 0%, transparent 45%),
+        radial-gradient(circle at 85% 85%, rgba(184, 41, 47, 0.12) 0%, transparent 50%),
+        repeating-linear-gradient(45deg, rgba(217, 164, 65, 0.025) 0px, rgba(217, 164, 65, 0.025) 1px, transparent 1px, transparent 22px);
+      color: var(--ivory);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      min-height: 100vh;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    /* Unnecessary Falling Emoji Layer */
+    #emoji-rain-layer {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 900;
+      overflow: hidden;
+    }
+
+    .falling-emoji {
+      position: absolute;
+      top: -50px;
+      animation: fallDown linear forwards;
+      filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.45));
+      opacity: 0.92;
+    }
+
+    @keyframes fallDown {
+      0% {
+        transform: translateY(-50px) rotate(0deg);
+      }
+      100% {
+        transform: translateY(112vh) rotate(540deg);
+      }
+    }
+
+    /* Royal Top Marquee */
+    .royal-banner {
+      background: linear-gradient(90deg, #120804, #33190b, #120804);
+      border-bottom: 1px solid var(--gold-dim);
+      padding: 8px 16px;
+      text-align: center;
+      font-size: 0.78rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold-bright);
+    }
+
+    /* Header */
+    header {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 26px 24px 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      border-bottom: 1px solid var(--gold-dim);
+      position: relative;
+      z-index: 10;
+    }
+
+    .brand-crest {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .crest-emblem {
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      border: 2px solid var(--gold);
+      background: radial-gradient(circle, #3d2010 0%, #190d07 100%);
+      display: grid;
+      place-items: center;
+      box-shadow: 0 0 24px rgba(217, 164, 65, 0.25);
+      flex-shrink: 0;
+    }
+
+    .brand-title h1 {
+      font-family: 'Cinzel Decorative', serif;
+      font-size: clamp(1.2rem, 2.5vw, 1.85rem);
+      color: var(--gold-bright);
+      letter-spacing: 0.04em;
+      line-height: 1.15;
+    }
+
+    .brand-title p {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 1.05rem;
+      color: var(--ivory-muted);
+      margin-top: 2px;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .sound-toggle {
+      background: rgba(217, 164, 65, 0.12);
+      border: 1px solid var(--gold-dim);
+      color: var(--gold-bright);
+      padding: 9px 14px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .sound-toggle:hover {
+      background: rgba(217, 164, 65, 0.22);
+      border-color: var(--gold);
+    }
+
+    /* Main Grid */
+    main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 28px 24px 90px;
+      display: grid;
+      grid-template-columns: 1.25fr 0.95fr;
+      gap: 28px;
+      position: relative;
+      z-index: 10;
+    }
+
+    @media (max-width: 920px) {
+      main {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .royal-card {
+      background: linear-gradient(165deg, rgba(44, 24, 14, 0.94), rgba(25, 13, 7, 0.97));
+      border: 1px solid var(--gold-dim);
+      border-radius: 20px;
+      padding: 26px;
+      box-shadow: 0 24px 55px rgba(0, 0, 0, 0.55), inset 0 0 0 1px rgba(245, 205, 121, 0.06);
+      position: relative;
+    }
+
+    .section-kicker {
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      color: var(--gold);
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .card-heading {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--ivory);
+      line-height: 1.15;
+    }
+
+    /* Auto-Zooming Product Showcase */
+    .showcase-stage {
+      margin: 22px 0;
+      height: 290px;
+      border-radius: 16px;
+      border: 1px solid var(--gold-dim);
+      background: radial-gradient(circle at center, #3e2110 0%, #170b05 85%);
+      overflow: hidden;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .zoom-track {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      animation: aggressiveAutoZoom 4.2s ease-in-out infinite alternate;
+      will-change: transform;
+    }
+
+    @keyframes aggressiveAutoZoom {
+      0% {
+        transform: scale(0.72) rotate(-2deg);
+      }
+      45% {
+        transform: scale(1.48) rotate(1.5deg);
+      }
+      75% {
+        transform: scale(0.88) rotate(-1deg);
+      }
+      100% {
+        transform: scale(1.65) rotate(2deg);
+      }
+    }
+
+    .variant-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .variant-btn {
+      flex: 1 1 150px;
+      background: rgba(255, 248, 235, 0.04);
+      border: 1px solid var(--gold-dim);
+      border-radius: 12px;
+      padding: 12px 14px;
+      color: var(--ivory);
+      text-align: left;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .variant-btn.active {
+      background: linear-gradient(135deg, rgba(217, 164, 65, 0.24), rgba(217, 164, 65, 0.08));
+      border-color: var(--gold-bright);
+      box-shadow: 0 0 18px rgba(217, 164, 65, 0.2);
+    }
+
+    .variant-btn strong {
+      display: block;
+      font-size: 0.95rem;
+      color: var(--gold-bright);
+    }
+
+    .variant-btn span {
+      font-size: 0.8rem;
+      color: var(--ivory-muted);
+    }
+
+    /* Quantity & Angry Face Row */
+    .qty-control-box {
+      background: rgba(15, 7, 3, 0.65);
+      border: 1px solid var(--gold-dim);
+      border-radius: 16px;
+      padding: 18px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .qty-stepper {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .step-btn {
+      width: 46px;
+      height: 46px;
+      border-radius: 12px;
+      border: 1px solid var(--gold);
+      background: linear-gradient(180deg, #3c2010, #231108);
+      color: var(--gold-bright);
+      font-size: 1.45rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: transform 0.12s ease, background 0.2s ease;
+    }
+
+    .step-btn:hover {
+      background: linear-gradient(180deg, #522c16, #2f170b);
+    }
+
+    .step-btn:active {
+      transform: scale(0.93);
+    }
+
+    .qty-readout {
+      min-width: 86px;
+      text-align: center;
+    }
+
+    .qty-number {
+      font-family: 'Cinzel Decorative', serif;
+      font-size: 2rem;
+      color: var(--gold-bright);
+      line-height: 1;
+    }
+
+    .qty-unit {
+      font-size: 0.74rem;
+      color: var(--ivory-muted);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-top: 4px;
+    }
+
+    /* Low Quantity Angry Face Indicator */
+    .mood-indicator {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 10px 14px;
+      border-radius: 14px;
+      background: rgba(184, 41, 47, 0.16);
+      border: 1px solid rgba(231, 76, 60, 0.45);
+      transition: all 0.25s ease;
+    }
+
+    .mood-indicator.satisfied {
+      background: rgba(31, 122, 76, 0.16);
+      border-color: rgba(46, 204, 113, 0.4);
+    }
+
+    .angry-face-svg {
+      width: 46px;
+      height: 46px;
+      flex-shrink: 0;
+      animation: furiousShake 0.35s infinite alternate;
+    }
+
+    .mood-indicator.satisfied .angry-face-svg {
+      animation: none;
+    }
+
+    @keyframes furiousShake {
+      0% { transform: rotate(-6deg) scale(1.02); }
+      100% { transform: rotate(6deg) scale(1.08); }
+    }
+
+    .mood-caption {
+      font-size: 0.84rem;
+      line-height: 1.3;
+    }
+
+    .mood-caption strong {
+      display: block;
+      color: #ff8a84;
+    }
+
+    .mood-indicator.satisfied .mood-caption strong {
+      color: #7ee2b8;
+    }
+
+    /* Warden Venkatesh Panel */
+    .warden-card {
+      border-color: rgba(217, 164, 65, 0.42);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .warden-header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--gold-dim);
+    }
+
+    .warden-avatar {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      border: 2px solid var(--gold);
+      background: radial-gradient(circle, #4a2713, #1c0e07);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      position: relative;
+    }
+
+    .warden-avatar.scolding {
+      animation: wardenPulse 0.3s ease-in-out 4;
+      border-color: #ff6b6b;
+      box-shadow: 0 0 22px rgba(231, 76, 60, 0.55);
+    }
+
+    @keyframes wardenPulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.12); }
+    }
+
+    .warden-speech {
+      background: rgba(14, 7, 3, 0.72);
+      border-left: 3px solid var(--gold);
+      border-radius: 0 14px 14px 0;
+      padding: 16px 18px;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.24rem;
+      line-height: 1.42;
+      color: var(--ivory);
+      min-height: 98px;
+      display: flex;
+      align-items: center;
+    }
+
+    /* Order Summary & Payment Gate */
+    .ledger-rows {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      padding: 14px 0;
+      border-top: 1px solid var(--gold-dim);
+      border-bottom: 1px solid var(--gold-dim);
+      font-size: 0.94rem;
+    }
+
+    .ledger-row {
+      display: flex;
+      justify-content: space-between;
+      color: var(--ivory-muted);
+    }
+
+    .ledger-row.total {
+      font-size: 1.18rem;
+      font-weight: 700;
+      color: var(--gold-bright);
+      padding-top: 6px;
+    }
+
+    /* Elusive Naked Emoji Order Stage */
+    .order-stage {
+      position: relative;
+      height: 112px;
+      border-radius: 14px;
+      border: 1px dashed var(--gold-dim);
+      background: rgba(13, 6, 3, 0.55);
+      overflow: hidden;
+    }
+
+    .emoji-order-btn {
+      position: absolute;
+      width: 54px;
+      height: 54px;
+      border-radius: 50%;
+      border: 2px solid var(--gold-bright);
+      background: radial-gradient(circle, #542d16, #241208);
+      font-size: 1.7rem;
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.65);
+      transition: opacity 0.2s ease, transform 0.15s ease;
+    }
+
+    .emoji-order-btn:hover {
+      transform: scale(1.12);
+    }
+
+    .emoji-order-btn.hidden-cloak {
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    /* Stubborn 20-Second Payment Options */
+    .payment-zone {
+      display: none;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 4px;
+    }
+
+    .payment-zone.unlocked-stage {
+      display: flex;
+    }
+
+    .pay-methods {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+
+    .pay-option-btn {
+      background: linear-gradient(180deg, #3b2010, #211007);
+      border: 1px solid var(--gold);
+      color: var(--gold-bright);
+      padding: 12px 8px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 0.85rem;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .pay-option-btn:hover {
+      background: linear-gradient(180deg, #522d17, #2c160a);
+    }
+
+    .pay-status-bar {
+      font-size: 0.84rem;
+      color: #f6b96b;
+      background: rgba(230, 126, 34, 0.12);
+      border: 1px solid rgba(230, 126, 34, 0.35);
+      border-radius: 10px;
+      padding: 10px 12px;
+      min-height: 42px;
+    }
+
+    /* Final Receipt Modal */
+    .receipt-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(10, 5, 2, 0.84);
+      backdrop-filter: blur(6px);
+      display: none;
+      place-items: center;
+      z-index: 1000;
+      padding: 20px;
+    }
+
+    .receipt-overlay.open {
+      display: grid;
+    }
+
+    .receipt-box {
+      max-width: 440px;
+      width: 100%;
+      background: linear-gradient(170deg, #2d180d, #170b05);
+      border: 2px solid var(--gold);
+      border-radius: 22px;
+      padding: 28px;
+      text-align: center;
+      box-shadow: 0 30px 70px rgba(0, 0, 0, 0.8);
+    }
+
+    .receipt-box h2 {
+      font-family: 'Cinzel Decorative', serif;
+      color: var(--gold-bright);
+      margin: 12px 0 8px;
+      font-size: 1.45rem;
+    }
+
+    .receipt-box p {
+      color: var(--ivory-muted);
+      font-size: 0.94rem;
+      line-height: 1.5;
+      margin-bottom: 18px;
+    }
+
+    .reset-btn {
+      background: linear-gradient(135deg, var(--gold), #b98225);
+      color: #190d07;
+      border: none;
+      padding: 12px 24px;
+      border-radius: 999px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div id="emoji-rain-layer" aria-hidden="true"></div>
+
+  <div class="royal-banner">
+    Purveyors to the Royal Household of Mysuru &bull; Pure Nandini Ghee &bull; Freshly Clarified Hourly
+  </div>
+
+  <header>
+    <div class="brand-crest">
+      <div class="crest-emblem" aria-hidden="true">
+        <svg width="34" height="34" viewBox="0 0 64 64" fill="none">
+          <polygon points="32,4 58,20 58,44 32,60 6,44 6,20" stroke="#f5cd79" stroke-width="2.5" fill="rgba(217,164,65,0.14)"/>
+          <polygon points="32,12 50,23 50,41 32,52 14,41 14,23" stroke="#d9a441" stroke-width="1.5"/>
+          <circle cx="32" cy="32" r="7" fill="#f5cd79"/>
+        </svg>
+      </div>
+      <div class="brand-title">
+        <h1>Sri Mahalakshmi Mysore Pak Co.</h1>
+        <p>Est. 1935 &bull; Devaraja Market &amp; Royal Palace Road, Mysuru</p>
+      </div>
+    </div>
+
+    <div class="header-actions">
+      <button type="button" class="sound-toggle" id="audioToggleBtn">🔊 Warden Audio: ON</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Left Column: Heritage Mysore Pak Showcase & Quantity -->
+    <section class="royal-card">
+      <div class="section-kicker">Royal Heritage Mithai</div>
+      <h2 class="card-heading" id="productHeading">Ghee-Drenched Honeycomb Mysore Pak</h2>
+
+      <div class="showcase-stage">
+        <div class="zoom-track" id="productZoomTrack">
+          <!-- Custom Multi-Layered Ghee Mysore Pak SVG Illustration -->
+          <svg width="260" height="210" viewBox="0 0 260 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <radialGradient id="plateGlow" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#f5cd79" stop-opacity="0.38"/>
+                <stop offset="100%" stop-color="#170b05" stop-opacity="0"/>
+              </radialGradient>
+              <linearGradient id="pakTop" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#f8c95c"/>
+                <stop offset="55%" stop-color="#df9a28"/>
+                <stop offset="100%" stop-color="#b96d12"/>
+              </linearGradient>
+              <linearGradient id="pakSide" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#c97a16"/>
+                <stop offset="100%" stop-color="#7c4108"/>
+              </linearGradient>
+              <linearGradient id="silverVarq" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9"/>
+                <stop offset="50%" stop-color="#dcdde2" stop-opacity="0.65"/>
+                <stop offset="100%" stop-color="#ffffff" stop-opacity="0.92"/>
+              </linearGradient>
+            </defs>
+
+            <ellipse cx="130" cy="155" rx="112" ry="38" fill="url(#plateGlow)"/>
+            <ellipse cx="130" cy="156" rx="102" ry="28" fill="#2c170b" stroke="#d9a441" stroke-width="2"/>
+            <ellipse cx="130" cy="154" rx="88" ry="21" stroke="#f5cd79" stroke-opacity="0.45" stroke-width="1"/>
+
+            <!-- Back Piece -->
+            <g transform="translate(52, 46)">
+              <polygon points="48,0 112,18 68,44 4,24" fill="url(#pakTop)"/>
+              <polygon points="4,24 68,44 68,84 4,62" fill="url(#pakSide)"/>
+              <polygon points="68,44 112,18 112,58 68,84" fill="#9a540c"/>
+              <!-- Honeycomb pores -->
+              <circle cx="28" cy="44" r="2.3" fill="#683304" opacity="0.7"/>
+              <circle cx="44" cy="54" r="3.1" fill="#683304" opacity="0.75"/>
+              <circle cx="56" cy="48" r="2" fill="#683304" opacity="0.65"/>
+              <circle cx="85" cy="42" r="2.7" fill="#592a03" opacity="0.7"/>
+              <circle cx="96" cy="34" r="2.1" fill="#592a03" opacity="0.65"/>
+            </g>
+
+            <!-- Front Hero Piece -->
+            <g transform="translate(76, 78)">
+              <polygon points="56,0 128,22 76,52 4,28" fill="url(#pakTop)"/>
+              <polygon points="4,28 76,52 76,96 4,70" fill="url(#pakSide)"/>
+              <polygon points="76,52 128,22 128,66 76,96" fill="#98510b"/>
+              <!-- Edible Silver Varq Leaf -->
+              <polygon points="44,12 88,24 66,38 28,24" fill="url(#silverVarq)"/>
+              <!-- Honeycomb Pores -->
+              <circle cx="22" cy="48" r="2.8" fill="#632f04" opacity="0.75"/>
+              <circle cx="38" cy="58" r="3.5" fill="#632f04" opacity="0.8"/>
+              <circle cx="54" cy="64" r="2.4" fill="#632f04" opacity="0.7"/>
+              <circle cx="64" cy="55" r="3" fill="#632f04" opacity="0.75"/>
+              <circle cx="94" cy="48" r="3.2" fill="#542703" opacity="0.75"/>
+              <circle cx="110" cy="38" r="2.5" fill="#542703" opacity="0.7"/>
+              <!-- Glistening Ghee Droplets -->
+              <path d="M18 66 C18 72, 12 75, 12 79 C12 83, 24 83, 24 79 C24 75, 18 72, 18 66 Z" fill="#ffd970"/>
+              <path d="M116 56 C116 62, 111 65, 111 68 C111 71, 121 71, 121 68 C121 65, 116 62, 116 56 Z" fill="#ffd970"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+
+      <div class="variant-pills" id="variantGroup">
+        <button type="button" class="variant-btn active" data-name="Royal Gold Ghee Mysore Pak" data-price="140">
+          <strong>Royal Gold Ghee</strong>
+          <span>₹140 / piece &bull; Triple-roast gram flour</span>
+        </button>
+        <button type="button" class="variant-btn" data-name="Saffron & Cardamom Heritage Pak" data-price="175">
+          <strong>Kashmiri Kesar Pak</strong>
+          <span>₹175 / piece &bull; Pampore saffron threads</span>
+        </button>
+        <button type="button" class="variant-btn" data-name="Palace Cashew Honeycomb Pak" data-price="195">
+          <strong>Palace Kaju Honeycomb</strong>
+          <span>₹195 / piece &bull; Roasted Goa cashews</span>
+        </button>
+      </div>
+
+      <div class="qty-control-box">
+        <div class="qty-stepper">
+          <button type="button" class="step-btn" id="decQtyBtn" aria-label="Decrease quantity">&minus;</button>
+          <div class="qty-readout">
+            <div class="qty-number" id="qtyDisplay">2</div>
+            <div class="qty-unit">Pieces</div>
+          </div>
+          <button type="button" class="step-btn" id="incQtyBtn" aria-label="Increase quantity">+</button>
+        </div>
+
+        <div class="mood-indicator" id="moodBox">
+          <svg class="angry-face-svg" id="moodFaceSvg" viewBox="0 0 64 64">
+            <defs>
+              <radialGradient id="angryGrad" cx="35%" cy="30%" r="70%">
+                <stop offset="0%" stop-color="#ff6b5b"/>
+                <stop offset="65%" stop-color="#d62828"/>
+                <stop offset="100%" stop-color="#7f0f0f"/>
+              </radialGradient>
+            </defs>
+            <circle cx="32" cy="32" r="28" fill="url(#angryGrad)" stroke="#ffb4a2" stroke-width="2"/>
+            <!-- Furrowed Angry Brows -->
+            <path d="M14 21 L27 27" stroke="#2b0505" stroke-width="4" stroke-linecap="round"/>
+            <path d="M50 21 L37 27" stroke="#2b0505" stroke-width="4" stroke-linecap="round"/>
+            <!-- Glaring Eyes -->
+            <circle cx="22" cy="30" r="3.5" fill="#fff"/>
+            <circle cx="42" cy="30" r="3.5" fill="#fff"/>
+            <circle cx="22.5" cy="30" r="1.8" fill="#1a0303"/>
+            <circle cx="41.5" cy="30" r="1.8" fill="#1a0303"/>
+            <!-- Furious Frown -->
+            <path d="M20 47 Q32 37 44 47" stroke="#2b0505" stroke-width="4" stroke-linecap="round" fill="none"/>
+          </svg>
+          <div class="mood-caption" id="moodText">
+            <strong>Meager Portion Alert!</strong>
+            <span>Under 5 pieces insults the royal kitchen.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Right Column: Warden Venkatesh & Checkout -->
+    <aside class="royal-card warden-card">
+      <div>
+        <div class="warden-header">
+          <div class="warden-avatar" id="wardenAvatar">
+            <svg width="42" height="42" viewBox="0 0 64 64" fill="none">
+              <circle cx="32" cy="34" r="18" fill="#e0a97d"/>
+              <!-- Mysore Peta Turban -->
+              <path d="M12 24 C14 10, 50 10, 52 24 Z" fill="#b8292f" stroke="#f5cd79" stroke-width="2"/>
+              <path d="M16 20 Q32 26 48 20" stroke="#f5cd79" stroke-width="2.5" fill="none"/>
+              <!-- Stern Glasses & Handlebar Mustache -->
+              <rect x="19" y="29" width="10" height="7" rx="2" stroke="#190d07" stroke-width="2" fill="rgba(255,255,255,0.25)"/>
+              <rect x="35" y="29" width="10" height="7" rx="2" stroke="#190d07" stroke-width="2" fill="rgba(255,255,255,0.25)"/>
+              <line x1="29" y1="32" x2="35" y2="32" stroke="#190d07" stroke-width="2"/>
+              <path d="M21 43 Q32 38 43 43 Q38 46 32 42 Q26 46 21 43 Z" fill="#1c1410"/>
+            </svg>
+          </div>
+          <div>
+            <div class="section-kicker" style="margin-bottom:2px;">Chief Kitchen Warden</div>
+            <h3 style="font-family:'Cormorant Garamond',serif; font-size:1.45rem; color:var(--gold-bright);">Warden Venkatesh</h3>
+          </div>
+        </div>
+
+        <div class="warden-speech" id="wardenSpeech">
+          “Stand straight! This is a heritage mithai counter, not a playground. Mind your hands and show proper respect to the ghee!”
+        </div>
+      </div>
+
+      <div class="ledger-rows">
+        <div class="ledger-row">
+          <span>Selected Mithai</span>
+          <span id="summaryVariant" style="color:var(--ivory); font-weight:600;">Royal Gold Ghee</span>
+        </div>
+        <div class="ledger-row">
+          <span>Box Quantity</span>
+          <span id="summaryQty" style="color:var(--ivory); font-weight:600;">2 pieces</span>
+        </div>
+        <div class="ledger-row">
+          <span>Silver Varq &amp; Ghee Packaging</span>
+          <span style="color:var(--ivory);">Complimentary</span>
+        </div>
+        <div class="ledger-row total">
+          <span>Royal Total</span>
+          <span id="summaryTotal">₹280</span>
+        </div>
+      </div>
+
+      <!-- Elusive Naked Emoji Order Stage -->
+      <div>
+        <div class="section-kicker" style="margin-bottom:8px;">Dispatch Counter</div>
+        <div class="order-stage" id="orderStage">
+          <button type="button" class="emoji-order-btn" id="emojiOrderBtn" aria-label="Place Order">🛒</button>
+        </div>
+      </div>
+
+      <!-- 20-Second Stubborn Payment Gate -->
+      <div class="payment-zone" id="paymentZone">
+        <div class="section-kicker">Royal Treasury Settlement</div>
+        <div class="pay-methods">
+          <button type="button" class="pay-option-btn" data-method="UPI / BHIM">💳 UPI</button>
+          <button type="button" class="pay-option-btn" data-method="Royal Card">🏦 Card</button>
+          <button type="button" class="pay-option-btn" data-method="Gold Mohur">🪙 Cash</button>
+        </div>
+        <div class="pay-status-bar" id="payStatusBar">
+          Select a treasury mode to authorize payment.
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <!-- Receipt Modal -->
+  <div class="receipt-overlay" id="receiptOverlay">
+    <div class="receipt-box">
+      <div style="font-size:2.8rem;">👑🍬</div>
+      <h2>Royal Order Confirmed!</h2>
+      <p id="receiptDetails">Your fresh batch of Mysore Pak has survived Warden Venkatesh’s inspection and is being packed in pure banana leaf &amp; gold foil.</p>
+      <button type="button" class="reset-btn" id="newOrderBtn">Start Another Order</button>
+    </div>
+  </div>
+
+  <script>
+    (() => {
+      // State
+      let quantity = 2;
+      let unitPrice = 140;
+      let variantName = 'Royal Gold Ghee Mysore Pak';
+      let audioEnabled = true;
+
+      // Single-click vs Double-click timers
+      let incClickTimer = null;
+      let decClickTimer = null;
+      let orderClickTimer = null;
+
+      // Payment 20-second stubborn lock state
+      let paymentStartTime = null;
+      let paymentClickAttempts = 0;
+
+      // DOM elements
+      const qtyDisplay = document.getElementById('qtyDisplay');
+      const summaryVariant = document.getElementById('summaryVariant');
+      const summaryQty = document.getElementById('summaryQty');
+      const summaryTotal = document.getElementById('summaryTotal');
+      const moodBox = document.getElementById('moodBox');
+      const moodFaceSvg = document.getElementById('moodFaceSvg');
+      const moodText = document.getElementById('moodText');
+      const wardenSpeech = document.getElementById('wardenSpeech');
+      const wardenAvatar = document.getElementById('wardenAvatar');
+      const orderStage = document.getElementById('orderStage');
+      const emojiOrderBtn = document.getElementById('emojiOrderBtn');
+      const paymentZone = document.getElementById('paymentZone');
+      const payStatusBar = document.getElementById('payStatusBar');
+      const receiptOverlay = document.getElementById('receiptOverlay');
+      const receiptDetails = document.getElementById('receiptDetails');
+      const audioToggleBtn = document.getElementById('audioToggleBtn');
+      const rainLayer = document.getElementById('emoji-rain-layer');
+
+      // Web Audio Warden Whistle & Scold Sound
+      let audioCtx = null;
+      function playWardenAlert(harsh = true) {
+        if (!audioEnabled) return;
+        try {
+          if (!audioCtx) {
+            audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+          }
+          if (audioCtx.state === 'suspended') audioCtx.resume();
+
+          const osc = audioCtx.createOscillator();
+          const gain = audioCtx.createGain();
+          osc.type = harsh ? 'sawtooth' : 'triangle';
+          const now = audioCtx.currentTime;
+
+          if (harsh) {
+            osc.frequency.setValueAtTime(520, now);
+            osc.frequency.exponentialRampToValueAtTime(210, now + 0.24);
+          } else {
+            osc.frequency.setValueAtTime(440, now);
+            osc.frequency.exponentialRampToValueAtTime(660, now + 0.16);
+          }
+
+          gain.gain.setValueAtTime(0.08, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.26);
+          osc.connect(gain);
+          gain.connect(audioCtx.destination);
+          osc.start(now);
+          osc.stop(now + 0.27);
+        } catch (e) {}
+      }
+
+      const scoldLines = [
+        "“A single lazy tap?! I saw that! As penalty, I have added extra pieces to your tray!”",
+        "“Do you think this is a roadside bus stop? Show firm commitment or enjoy the extra Mysore Pak!”",
+        "“Careless finger! The kitchen scale jumped because you tapped timidly. Pay up!”",
+        "“Hmph! Amateur clicking! I have personally tossed more golden pieces into your box!”"
+      ];
+
+      function wardenSpeak(text, isScold = false) {
+        wardenSpeech.textContent = text;
+        wardenAvatar.classList.remove('scolding');
+        void wardenAvatar.offsetWidth;
+        if (isScold) {
+          wardenAvatar.classList.add('scolding');
+          playWardenAlert(true);
+        } else {
+          playWardenAlert(false);
+        }
+      }
+
+      audioToggleBtn.addEventListener('click', () => {
+        audioEnabled = !audioEnabled;
+        audioToggleBtn.textContent = audioEnabled ? '🔊 Warden Audio: ON' : '🔇 Warden Audio: OFF';
+      });
+
+      // Update UI & Low-Quantity Angry Face
+      function renderState() {
+        qtyDisplay.textContent = quantity;
+        summaryVariant.textContent = variantName.replace(' Mysore Pak', '');
+        summaryQty.textContent = `${quantity} ${quantity === 1 ? 'piece' : 'pieces'}`;
+        summaryTotal.textContent = `₹${(quantity * unitPrice).toLocaleString('en-IN')}`;
+
+        if (quantity < 5) {
+          moodBox.classList.remove('satisfied');
+          moodFaceSvg.innerHTML = `
+            <defs>
+              <radialGradient id="angryGrad" cx="35%" cy="30%" r="70%">
+                <stop offset="0%" stop-color="#ff6b5b"/>
+                <stop offset="65%" stop-color="#d62828"/>
+                <stop offset="100%" stop-color="#7f0f0f"/>
+              </radialGradient>
+            </defs>
+            <circle cx="32" cy="32" r="28" fill="url(#angryGrad)" stroke="#ffb4a2" stroke-width="2"/>
+            <path d="M14 21 L27 27" stroke="#2b0505" stroke-width="4" stroke-linecap="round"/>
+            <path d="M50 21 L37 27" stroke="#2b0505" stroke-width="4" stroke-linecap="round"/>
+            <circle cx="22" cy="30" r="3.5" fill="#fff"/>
+            <circle cx="42" cy="30" r="3.5" fill="#fff"/>
+            <circle cx="22.5" cy="30" r="1.8" fill="#1a0303"/>
+            <circle cx="41.5" cy="30" r="1.8" fill="#1a0303"/>
+            <path d="M20 47 Q32 37 44 47" stroke="#2b0505" stroke-width="4" stroke-linecap="round" fill="none"/>
+          `;
+          moodText.innerHTML = `
+            <strong>Furious Portion! (${quantity} pcs)</strong>
+            <span>Less than 5 pieces angers the royal cooks!</span>
+          `;
+        } else {
+          moodBox.classList.add('satisfied');
+          moodFaceSvg.innerHTML = `
+            <circle cx="32" cy="32" r="28" fill="#1f7a4c" stroke="#8ce99a" stroke-width="2"/>
+            <circle cx="22" cy="27" r="3.2" fill="#fff"/>
+            <circle cx="42" cy="27" r="3.2" fill="#fff"/>
+            <path d="M20 39 Q32 50 44 39" stroke="#fff" stroke-width="3.8" stroke-linecap="round" fill="none"/>
+          `;
+          moodText.innerHTML = `
+            <strong>Respectable Royal Box</strong>
+            <span>${quantity} pieces meets Mysuru hospitality standards.</span>
+          `;
+        }
+      }
+
+      // Variant selection (double-click only, single-click inflates quantity)
+      document.querySelectorAll('.variant-btn').forEach((btn) => {
+        let vTimer = null;
+        btn.addEventListener('click', () => {
+          if (vTimer) clearTimeout(vTimer);
+          vTimer = setTimeout(() => {
+            const penalty = Math.floor(Math.random() * 3) + 3;
+            quantity += penalty;
+            renderState();
+            wardenSpeak(scoldLines[Math.floor(Math.random() * scoldLines.length)], true);
+          }, 260);
+        });
+
+        btn.addEventListener('dblclick', () => {
+          if (vTimer) clearTimeout(vTimer);
+          document.querySelectorAll('.variant-btn').forEach((b) => b.classList.remove('active'));
+          btn.classList.add('active');
+          variantName = btn.dataset.name;
+          unitPrice = Number(btn.dataset.price);
+          renderState();
+          wardenSpeak(`“Very well. ${variantName} selected. Proceed properly.”`, false);
+        });
+      });
+
+      // Quantity Increment: Double-click adds 1; Single-click raises quantity far more than intended!
+      const incQtyBtn = document.getElementById('incQtyBtn');
+      incQtyBtn.addEventListener('click', () => {
+        if (incClickTimer) clearTimeout(incClickTimer);
+        incClickTimer = setTimeout(() => {
+          const surge = Math.floor(Math.random() * 4) + 3; // +3 to +6 unexpected jump
+          quantity += surge;
+          renderState();
+          wardenSpeak(scoldLines[Math.floor(Math.random() * scoldLines.length)], true);
+        }, 260);
+      });
+
+      incQtyBtn.addEventListener('dblclick', () => {
+        if (incClickTimer) clearTimeout(incClickTimer);
+        quantity += 1;
+        renderState();
+        wardenSpeak("“Good. One disciplined piece added to the silver platter.”", false);
+      });
+
+      // Quantity Decrement: Double-click subtracts 1; Single-click sabotages and raises quantity instead!
+      const decQtyBtn = document.getElementById('decQtyBtn');
+      decQtyBtn.addEventListener('click', () => {
+        if (decClickTimer) clearTimeout(decClickTimer);
+        decClickTimer = setTimeout(() => {
+          const surge = Math.floor(Math.random() * 4) + 2; // Adds instead of subtracting
+          quantity += surge;
+          renderState();
+          wardenSpeak("“Trying to reduce your order with a flimsy single tap?! I added more instead!”", true);
+        }, 260);
+      });
+
+      decQtyBtn.addEventListener('dblclick', () => {
+        if (decClickTimer) clearTimeout(decClickTimer);
+        if (quantity > 1) {
+          quantity -= 1;
+          renderState();
+          wardenSpeak("“Hmph. Reduced by one piece. Do not make it too small!”", false);
+        } else {
+          wardenSpeak("“Zero Mysore Pak?! Are you here to waste my time?!”", true);
+        }
+      });
+
+      // Elusive Emoji Order Button: Naked/visible for 3 to 4 seconds, then hides and teleports
+      function cycleOrderButton() {
+        const stageRect = orderStage.getBoundingClientRect();
+        const maxX = Math.max(12, stageRect.width - 66);
+        const maxY = Math.max(10, stageRect.height - 64);
+
+        const randX = Math.floor(Math.random() * maxX);
+        const randY = Math.floor(Math.random() * maxY);
+
+        emojiOrderBtn.style.left = `${randX}px`;
+        emojiOrderBtn.style.top = `${randY}px`;
+        emojiOrderBtn.classList.remove('hidden-cloak');
+
+        // Visible ("naked") for 3 to 4 seconds (3000ms - 4000ms)
+        const nakedDuration = 3000 + Math.floor(Math.random() * 1000);
+        setTimeout(() => {
+          emojiOrderBtn.classList.add('hidden-cloak');
+          // Hidden for 1.8 to 2.8 seconds before reappearing elsewhere
+          const hideDuration = 1800 + Math.floor(Math.random() * 1000);
+          setTimeout(cycleOrderButton, hideDuration);
+        }, nakedDuration);
+      }
+
+      cycleOrderButton();
+
+      // Emoji Order Button Clicks (Double-click opens payment gate; single-click inflates quantity)
+      emojiOrderBtn.addEventListener('click', () => {
+        if (orderClickTimer) clearTimeout(orderClickTimer);
+        orderClickTimer = setTimeout(() => {
+          quantity += 3;
+          renderState();
+          wardenSpeak("“Stop poking the cart like a mosquito! Three more pieces added to your bill!”", true);
+        }, 260);
+      });
+
+      emojiOrderBtn.addEventListener('dblclick', () => {
+        if (orderClickTimer) clearTimeout(orderClickTimer);
+        paymentZone.classList.add('unlocked-stage');
+        if (!paymentStartTime) {
+          paymentStartTime = Date.now();
+        }
+        wardenSpeak("“So you finally caught the order cart! Now settle your dues at the treasury.”", false);
+      });
+
+      // Stubborn Payment Options: Clickable immediately, but refuses to open until 20 seconds have passed!
+      document.querySelectorAll('.pay-option-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          if (!paymentStartTime) paymentStartTime = Date.now();
+          paymentClickAttempts += 1;
+
+          const elapsedSec = (Date.now() - paymentStartTime) / 1000;
+          const remaining = Math.ceil(20 - elapsedSec);
+
+          if (elapsedSec < 20) {
+            payStatusBar.textContent = `⏳ ${btn.dataset.method} clicked (${paymentClickAttempts}x) — Royal treasury ledger still verifying... (${remaining}s remaining)`;
+            wardenSpeak(
+              `“Stop hammering ${btn.dataset.method}! You clicked ${paymentClickAttempts} times already—patience is a virtue in Mysuru!”`,
+              true
+            );
+          } else {
+            // Double-click confirmation or final click after 20s completes checkout
+            payStatusBar.textContent = `✅ ${btn.dataset.method} authorized after ${paymentClickAttempts} attempts!`;
+            receiptDetails.textContent = `${quantity} × ${variantName} (₹${(quantity * unitPrice).toLocaleString('en-IN')}) paid via ${btn.dataset.method}. Warden Venkatesh reluctantly approves your discipline.`;
+            receiptOverlay.classList.add('open');
+            playWardenAlert(false);
+          }
+        });
+      });
+
+      document.getElementById('newOrderBtn').addEventListener('click', () => {
+        receiptOverlay.classList.remove('open');
+        quantity = 2;
+        paymentStartTime = null;
+        paymentClickAttempts = 0;
+        paymentZone.classList.remove('unlocked-stage');
+        payStatusBar.textContent = 'Select a treasury mode to authorize payment.';
+        renderState();
+        wardenSpeak("“Back again? Keep your fingers disciplined this time!”", false);
+      });
+
+      // Unnecessary Falling Emojis across the entire page
+      const unnecessaryEmojis = ['🟨', '🧈', '👑', '🍯', '✨', '😡', '🍬', '🪔', '🦚', '💸', '🔥', '🥴'];
+      function spawnFallingEmoji() {
+        const el = document.createElement('span');
+        el.className = 'falling-emoji';
+        el.textContent = unnecessaryEmojis[Math.floor(Math.random() * unnecessaryEmojis.length)];
+        el.style.left = `${Math.random() * 98}vw`;
+        el.style.fontSize = `${16 + Math.floor(Math.random() * 20)}px`;
+        const duration = 3.5 + Math.random() * 4.5;
+        el.style.animationDuration = `${duration}s`;
+        rainLayer.appendChild(el);
+        setTimeout(() => el.remove(), duration * 1000 + 200);
+      }
+
+      setInterval(spawnFallingEmoji, 260);
+      renderState();
+    })();
+  </script>
+</body>
+</html>
